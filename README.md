@@ -21,7 +21,7 @@ AI/ML & LLM Engineer, Full-Stack Developer, and Forward Deployed Builder with a 
 * **[MAHORAGA](https://github.com/sowndhar-dev/MAHORAGA)** — 27-feature deep neural network for 5-class network intrusion detection paired with adaptive honeypots, deterministic threat mitigation, FastAPI, and a React monitoring dashboard.
 * **[DrugGuard Detection System](https://github.com/sowndhar-dev/DrugGuard-Detection-System)** — Real-time Chrome extension and FastAPI service using DistilBERT, MobileNetV2, and ONNX to detect obfuscated "algospeak" text and harmful images with risk scoring and automatic blurring.
 * **[Campus Canteen – Food Hub](https://github.com/sowndhar-dev/Campus-Canteen)** — Full-stack Angular, TypeScript, Node.js/Express, and MongoDB platform with JWT authentication, role-based access control, digital wallets, and real-time order tracking.
-* **Automated Hammering Machine** *(Mechanical Engineering Capstone, Jan–Apr 2023)* — Designed in SolidWorks and fabricated a mild-steel working prototype using an electric motor, pulley-belt transmission, and slider-crank/cam mechanism; performed force, torque, and velocity analysis plus repeatability testing.
+* **Automated Hammering Machine** *(Diploma Group Project, Jan–Apr 2023)* — [View Repo & Report](https://github.com/sowndhar-dev/Automated-Hammering-Machine): Designed in SolidWorks and fabricated a mild-steel working prototype using an electric motor, pulley-belt transmission, and slider-crank/cam mechanism; performed force, torque, and velocity analysis plus repeatability testing.
 
 ---
 
